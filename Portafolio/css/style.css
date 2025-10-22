@@ -1,0 +1,302 @@
+:root {
+    --TituloT: 'Montserrat', sans-serif;
+    --SubTituloT: 'Roboto', sans-serif;
+
+    --Gris: #F5F5F5;
+    --Blanco: #ffffff;
+    --Negro: #000000;
+    --AZULOSC: #0A192F;
+    --VerdeBoton1:#FF5733;
+    --NaranjaBoton1:#FF5733;
+}
+html {
+    box-sizing: border-box;
+    font-size: 62.5%; /* 1 rem = 10px */    
+}
+*, *:before, *:after {
+    box-sizing: inherit;
+}
+body {
+    font-family: var(--fuenteParrafos);/**no tenemos las fuentes en css y falta importarlo **/
+    font-size: 1.6rem;
+    line-height:1.5;
+    background-color:var(--AZULOSC);
+}
+.Titulo {
+	text-align: center;
+	color: var(--Gris);
+	font-size: 4rem;     /*tamaño de texto */
+   /** background-color: red;**/
+    margin: 1rem;
+    font-family:Montserrat, sans-serif;
+}
+
+.SubTitulo {
+    text-align: center;
+    color: var(--Gris);
+    font-size: 1.6rem;     /*tamaño de texto */
+    /**background-color: red; **/
+    margin: 1rem;
+    font-family:Roboto, sans-serif;
+}
+
+.Parrafo {
+	font-size: 1.2rem;
+	text-align: center;
+	color: var(--Gris);
+	/**background-color: yellow; **/
+    padding: 1rem 2rem; 
+    margin: 1rem 2rem 1rem 0rem; /** espara separar**/
+    font-family: Lato, sans-serif;
+}
+
+.Texto1 {
+    font-size: 1rem;
+    text-align: justify;
+    color: var(--Gris);
+    /**background-color: yellow; **/
+    padding: 1rem 2rem; 
+    margin: 1rem 2rem 1rem 0rem; /** espara separar**/
+    font-family: Roboto, sans-serif;
+}
+
+
+/** esto es otro **/
+@media (min-width: 768px) {
+ .navegacion {
+        display: grid;
+       /** grid-template-columns: 3fr 3fr; /** fracion de mi grid**/
+       /** grid-template-columns: repeat(2, 1fr);**/
+        grid-template-columns: repeat(4, 1fr);
+        /** Columna izquierda (2fr) y derecha (1fr)**/
+       /** column-gap: 4rem; /**espacio en fila y columnas**/
+        gap: 1rem; /** espacio entre f y c**/
+        margin: 1rem; /** espara separar**/
+        background-color: var(--Negro);
+
+    }   
+}
+
+.navegacion__enlace {
+    color: var(--Gris);
+      /* Convierte cada subcontenedor en un grid para 
+      que sus elementos se apilen */
+    display: grid;
+    /** Los elementos se colocarán en filas automáticamente,
+     ajustando el tamaño* */
+    grid-auto-rows: auto; /**esto no va pero es para que acomoden abajo si hay mas**/
+    background-color:var(--AZULOSC);
+    padding: 2rem;
+    text-align: center;
+    border-radius: 1rem;
+    margin: 1rem;
+    font-family: var(--TextT);
+    justify-items: center; /**centra cado uno de los objetos **/
+
+    }
+
+
+/** esto es otro **/
+
+/***
+ 
+ **/
+
+@media (min-width: 768px) {
+ .Contenedor{
+        display: grid;
+       /** grid-template-columns: 3fr 3fr; /** fracion de mi grid**/
+       /** grid-template-columns: repeat(2, 1fr);**/
+        grid-template-columns: 2fr 2fr;
+        /** Columna izquierda (2fr) y derecha (1fr)**/
+       /** column-gap: 4rem; /**espacio en fila y columnas**/
+        grid-auto-rows: auto; 
+        gap: 1rem; /** espacio entre f y c**/
+        margin: 1rem; /** espara separar**/
+        background-color:var(--Negro);
+    }  
+}
+
+ 
+.SubContenedor1{  /**2fr left y 1fr derecha  **/
+      /* Convierte cada subcontenedor en un grid para 
+      que sus elementos se apilen */
+    display: grid;
+    /** Los elementos se colocarán en filas automáticamente,
+     ajustando el tamaño* */
+    background-color:var(--AZULOSC);
+    padding: 2rem;
+    text-align: center;
+    border-radius: 1rem;
+    margin: 1rem;
+}
+
+.SubC1nieto {
+    color: var(--Gris);
+      /* Convierte cada subcontenedor en un grid para 
+      que sus elementos se apilen */
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    /** Los elementos se colocarán en filas automáticamente,
+     ajustando el tamaño* */
+   /** grid-auto-rows: auto; **/
+    background-color:var(--AZULOSC);
+    padding: 2rem;
+    text-align: justify;
+    border-radius: 1rem;
+    margin: 1rem;
+    justify-items: center; /**centra cado uno de los objetos **/
+}
+
+
+
+
+
+.SubContenedor2 {
+      /* Convierte cada subcontenedor en un grid para 
+      que sus elementos se apilen */
+    display: grid;
+    /** Los elementos se colocarán en filas automáticamente,
+     ajustando el tamaño* */
+    grid-auto-rows: auto;
+    background-color:var(--AZULOSC);
+    padding: 2rem;
+    text-align: justify;
+    border-radius: 1rem;
+    margin: 1rem;
+    justify-items: center; /**centra cado uno de los objetos **/
+}
+
+
+@media (min-width: 768px) {
+ .Footer1{
+        color: var(--Gris);
+        display: grid;
+       /** grid-template-columns: 3fr 3fr; /** fracion de mi grid**/
+       /** grid-template-columns: repeat(2, 1fr);**/
+        grid-template-columns: repeat(3, 1fr);
+        /** Columna izquierda (2fr) y derecha (1fr)**/
+       /** column-gap: 4rem; /**espacio en fila y columnas**/
+        gap: .3rem; /** espacio entre f y c**/
+        margin: 0rem; /** espara separar**/
+        background-color:var(--Negro);
+    }  
+}
+
+.SubFooter1{  /**2fr left y 1fr derecha  **/
+      /* Convierte cada subcontenedor en un grid para 
+      que sus elementos se apilen */
+    display: grid;
+    /** Los elementos se colocarán en filas automáticamente,
+     ajustando el tamaño* */
+    grid-auto-rows: auto;
+    background-color:var(--AZULOSC);
+    padding: 0rem;
+    text-align: center;
+    border-radius: 0rem;
+    margin: 0rem;
+    justify-items: center; /**centra cado uno de los objetos **/
+
+
+    font-size: 1rem;
+    color: var(--Gris);
+    /**background-color: yellow; **/
+    font-family: Roboto, sans-serif;
+
+}
+
+
+
+/** es otro y pertendece al Subcontenedor1**/
+.Foto1 {
+    width: 220px;
+    height:400px;
+    background-image: url(../imagen/foto.jpg);
+    background-repeat: no-repeat;
+    background-size: cover; 
+    /** ocupe por completo todo el contenedor **/
+    background-position: center;
+    /* Propiedad clave para hacerla circular */
+    border-radius: 50%;
+    /* Asegura que el contenido (la imagen de fondo) no se desborde del borde redondeado */
+    overflow: hidden;
+
+}   
+
+
+/**Segun fuera del Query porque FUERA DE AQUÍ, .Boton NO TIENE ESTILOS!  **/
+ .Boton1{
+    display: inline-block; /**ase adapta al tamaño del texto **/
+    color: var(--Blanco);
+    text-align: center;
+
+    background-color: var(--AzulBoton1);
+    border: none;    
+    margin-bottom: 2rem;
+    /** sepracion **/
+    padding: 1rem;
+    font-weight: 700;
+
+    /** deminusculas a mayusculas **/
+   /** text-transform: uppercase;**/   
+    /**font-weight: 700; **/
+    /** separacion de este boton los textos de arriba y abajo **/
+
+    }  
+
+    .Boton1:hover {
+        filter: brightness(115%);
+    }
+}
+
+
+ .Boton2{
+    display: inline-block; /**ase adapta al tamaño del texto **/
+    color: var(--Blanco);
+    text-align: center;
+
+    background-color: var(--NaranjaBoton1);
+    border: none;    
+    margin-bottom: 2rem;
+    /** sepracion **/
+    padding: 1rem;
+    font-weight: 700;
+
+    /** deminusculas a mayusculas **/
+   /** text-transform: uppercase;**/   
+    /**font-weight: 700; **/
+    /** separacion de este boton los textos de arriba y abajo **/
+
+    }  
+
+    .Boton2:hover {
+        filter: brightness(115%);
+    }
+}
+
+
+
+
+/**este es el hijo-padre del Subcontenedor1 **/  
+
+/** es otro**/
+
+.Formulario {
+    /**background-color: var(--blanco); **/
+    /** es para encimar el formulario a la imagen **/
+    margin: auto;
+    width: 95%;
+    padding: 1rem;
+    border-color: black;
+}
+
+
+
+
+
+
+
+
+
+
+
